@@ -1,0 +1,6 @@
+{
+  "name": "PawSync Admin",
+  "description": "Multi-tenant pet-service admin portal with OIDC authentication, staff availability scheduling, service catalog, and conflict-free booking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
